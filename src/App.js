@@ -18,7 +18,9 @@ function App(){
     //   <h1>Counter:{count}</h1>
     //   <button onClick={()=> setCount(count + 1)}>incrimenter</button>
     // </div>
-    <Button label="cliquer ici"/>
+    
+    <Button label="cliquer moi"/>
+    
   );
 
 }
